@@ -1,0 +1,8 @@
+{
+  "video": "01-Demonstration/Wargame-Demo-5min.mp4",
+  "audio_dir": "04-Narration/audio",
+  "out": "01-Demonstration/Wargame-Demo-5min-narrated.mp4",
+  "gap": 0.4,
+  "cuts": [[146.62, 158.62]],
+  "cues": [5.0,11.8,32.0,39.2,46.4,64.5,76.3,87.7,101.2,117.5,132.8,161.9,167.5,181.4,192.8,199.2,215.2,225.8,235.6,254.9,274.2]
+}

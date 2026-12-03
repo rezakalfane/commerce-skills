@@ -62,3 +62,7 @@ Use `screen-capture` for one-off screenshots or ad-hoc recordings that need cust
 - Selector-addressed clicks inside repeated components (carousel slides, product cards): scope precisely or use `nth` — carousels clone slides, and indexes go stale after any carousel click. For dynamic "click whatever is centered" logic, fall back to a custom script per `screen-capture`'s reference doc.
 - `<video>` elements won't actually play in the bundled headless Chromium (no H.264 decoder) — posters show, playback doesn't. Environment artifact, not a site bug.
 - If the run reports multiple `.webm` segments, a route compiled mid-recording: add the missing route (including hover-prefetch targets) to `warmup` and rerun.
+
+## Next step
+
+To add a voice-over to the finished silent video, use `narrate-demo-video`.
